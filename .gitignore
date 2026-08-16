@@ -1,0 +1,27 @@
+# Rust / build artifacts
+/target/
+
+# WinUI shell products
+apps/winui/out/
+apps/winui/release/
+.deepx-winui.log
+
+# prepare-daemon release-artifact 下载缓存
+/.cache/
+
+# MSIX 壳包：私钥与构建产物不入库
+apps/installer/msix/DeepX.pfx
+apps/installer/msix/DeepX-shell.msix
+
+# Installer products
+apps/installer/dist/
+apps/installer/staging/
+apps/installer/payload/desktop/
+
+# Generated packages
+/packages/
+
+# 诊断临时目录
+/.deepx-tmp/
+/.deepx-test/
+/.deepx-test-home/

@@ -1,0 +1,26 @@
+[workspace]
+resolver = "2"
+members = [
+    "apps/installer",
+    "apps/updater",
+    "apps/winui",
+    "crates/deepx-app-notifications",
+    "crates/deepx-fluent",
+    "crates/markdown-core",
+    "crates/markdown-winui",
+]
+
+[workspace.package]
+version = "1.0.0-rc.6"
+edition = "2024"
+license = "MIT"
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true
+codegen-units = 1
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+string_slice = "deny"

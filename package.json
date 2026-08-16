@@ -1,0 +1,6 @@
+{
+  "name": "deepx-winui-app",
+  "private": true,
+  "version": "1.0.0-rc.6",
+  "description": "DeepX Windows desktop layer — native WinUI3 shell, installer and updater (backend lives in DeepX monorepo)"
+}
